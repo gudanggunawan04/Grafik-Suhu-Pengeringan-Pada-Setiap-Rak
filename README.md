@@ -1,0 +1,1 @@
+# Grafik-Suhu-Pengeringan-Pada-Setiap-Rak
